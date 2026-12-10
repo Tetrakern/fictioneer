@@ -161,6 +161,28 @@ add_action( 'admin_enqueue_scripts', 'fictioneer_admin_scripts' );
 // =============================================================================
 
 /**
+ * Enqueue block editor stylesheet.
+ *
+ * @since 5.35.4
+ */
+
+function fictioneer_enqueue_block_editor_styles() {
+  $screen = is_admin() ? get_current_screen() : null;
+
+  if ( ! $screen || ! $screen->is_block_editor() || wp_should_load_block_editor_scripts_and_styles() ) {
+    return;
+  }
+
+  wp_enqueue_style(
+    'fictioneer-block-editor',
+    get_theme_file_uri( 'css/editor.css' ),
+    [],
+    fictioneer_get_cache_bust()
+  );
+}
+add_action( 'enqueue_block_assets', 'fictioneer_enqueue_block_editor_styles' );
+
+/**
  * Enqueue dynamic editor styles.
  *
  * @since 5.33.0
