@@ -7,7 +7,7 @@
       "uuidString" : "8FBBED4B-FAF6-4EE5-AC20-B162062715B3"
     }
   ],
-  "creatorBuild" : "34903",
+  "creatorBuild" : "36870",
   "files" : {
     "\/.gitattributes" : {
       "cB" : 0,
@@ -85,7 +85,6 @@
     },
     "\/assets\/fontawesome\/css\/all.min.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -188,7 +187,6 @@
     },
     "\/css\/admin.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -200,7 +198,6 @@
     },
     "\/css\/application-properties-splide.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -212,7 +209,6 @@
     },
     "\/css\/application-properties.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -224,7 +220,6 @@
     },
     "\/css\/application-splide.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -236,7 +231,6 @@
     },
     "\/css\/application.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -248,7 +242,6 @@
     },
     "\/css\/comments.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -260,7 +253,6 @@
     },
     "\/css\/customize\/card-frame-battered.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -272,7 +264,6 @@
     },
     "\/css\/customize\/card-frame-chamfered.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -284,7 +275,6 @@
     },
     "\/css\/customize\/card-frame-stacked.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -296,7 +286,6 @@
     },
     "\/css\/customize\/card-style-combined.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -308,7 +297,6 @@
     },
     "\/css\/customize\/card-style-unfolded-combined.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -320,7 +308,6 @@
     },
     "\/css\/customize\/content-list-style-free.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -332,7 +319,6 @@
     },
     "\/css\/customize\/content-list-style-full.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -344,7 +330,6 @@
     },
     "\/css\/customize\/content-list-style-lines.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -356,7 +341,6 @@
     },
     "\/css\/customize\/footer-style-isolated.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -368,7 +352,6 @@
     },
     "\/css\/customize\/header-image-style-battered.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -380,7 +363,6 @@
     },
     "\/css\/customize\/header-image-style-chamfered.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -392,7 +374,6 @@
     },
     "\/css\/customize\/header-image-style-grunge-frame-a-large.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -404,7 +385,6 @@
     },
     "\/css\/customize\/header-image-style-grunge-frame-a-small.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -416,7 +396,6 @@
     },
     "\/css\/customize\/header-style-post-content.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -428,7 +407,6 @@
     },
     "\/css\/customize\/header-style-text-center.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -440,7 +418,6 @@
     },
     "\/css\/customize\/header-style-top-split.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -452,7 +429,6 @@
     },
     "\/css\/customize\/header-style-wide.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -464,7 +440,6 @@
     },
     "\/css\/customize\/inset-header-image.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -476,7 +451,6 @@
     },
     "\/css\/customize\/page-style-battered.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -488,7 +462,6 @@
     },
     "\/css\/customize\/page-style-chamfered.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -500,7 +473,6 @@
     },
     "\/css\/customize\/page-style-grunge-a.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -512,7 +484,6 @@
     },
     "\/css\/customize\/page-style-interface-a.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -524,7 +495,6 @@
     },
     "\/css\/customize\/page-style-layered-peaks-a.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -536,7 +506,6 @@
     },
     "\/css\/customize\/page-style-layered-steps-a.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -548,7 +517,6 @@
     },
     "\/css\/customize\/page-style-ringbook.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -560,7 +528,6 @@
     },
     "\/css\/customize\/page-style-wave-a.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -572,7 +539,6 @@
     },
     "\/css\/customize\/polygon-battered.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -584,7 +550,6 @@
     },
     "\/css\/editor.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -596,7 +561,6 @@
     },
     "\/css\/fonts-base.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -608,7 +572,6 @@
     },
     "\/css\/fonts-full.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -620,7 +583,6 @@
     },
     "\/css\/fonts-head.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -632,7 +594,6 @@
     },
     "\/css\/settings.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -644,7 +605,6 @@
     },
     "\/css\/skin-template.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -845,7 +805,6 @@
     },
     "\/fonts\/cormorant-garamond\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -913,7 +872,6 @@
     },
     "\/fonts\/crimson-text\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -933,7 +891,6 @@
     },
     "\/fonts\/georgia\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -953,7 +910,6 @@
     },
     "\/fonts\/helvetica-neue\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -981,7 +937,6 @@
     },
     "\/fonts\/inter\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -1017,7 +972,6 @@
     },
     "\/fonts\/lato\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -1085,7 +1039,6 @@
     },
     "\/fonts\/merriweather\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -1121,7 +1074,6 @@
     },
     "\/fonts\/open-dyslexic-3\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -1189,7 +1141,6 @@
     },
     "\/fonts\/open-sans\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -1385,7 +1336,6 @@
     },
     "\/fonts\/roboto-mono\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -1485,7 +1435,6 @@
     },
     "\/fonts\/roboto-serif\/font.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -2558,7 +2507,6 @@
     },
     "\/src\/scss\/_alerts.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2571,7 +2519,6 @@
     },
     "\/src\/scss\/_archive.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2584,7 +2531,6 @@
     },
     "\/src\/scss\/_breadcrumbs.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2597,7 +2543,6 @@
     },
     "\/src\/scss\/_browser-hacks.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2610,7 +2555,6 @@
     },
     "\/src\/scss\/_card.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2623,7 +2567,6 @@
     },
     "\/src\/scss\/_chapter.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2636,7 +2579,6 @@
     },
     "\/src\/scss\/_collections.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2649,7 +2591,6 @@
     },
     "\/src\/scss\/_comment-section.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2662,7 +2603,6 @@
     },
     "\/src\/scss\/_consent.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2675,7 +2615,6 @@
     },
     "\/src\/scss\/_footer.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2688,7 +2627,6 @@
     },
     "\/src\/scss\/_header.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2701,7 +2639,6 @@
     },
     "\/src\/scss\/_icon-menu.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2714,7 +2651,6 @@
     },
     "\/src\/scss\/_lightbox.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2727,7 +2663,6 @@
     },
     "\/src\/scss\/_micro-menu.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2740,7 +2675,6 @@
     },
     "\/src\/scss\/_minimal.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2753,7 +2687,6 @@
     },
     "\/src\/scss\/_mobile-menu.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2766,7 +2699,6 @@
     },
     "\/src\/scss\/_navigation.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2779,7 +2711,6 @@
     },
     "\/src\/scss\/_notifications.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2792,7 +2723,6 @@
     },
     "\/src\/scss\/_pagination.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2805,7 +2735,6 @@
     },
     "\/src\/scss\/_paragraph-tools.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2818,7 +2747,6 @@
     },
     "\/src\/scss\/_post-list.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 0,
       "ft" : 4,
@@ -2831,7 +2759,6 @@
     },
     "\/src\/scss\/_post.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2844,7 +2771,6 @@
     },
     "\/src\/scss\/_print.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2857,7 +2783,6 @@
     },
     "\/src\/scss\/_profile.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2870,7 +2795,6 @@
     },
     "\/src\/scss\/_progress_bar.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2883,7 +2807,6 @@
     },
     "\/src\/scss\/_reader-settings.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2896,7 +2819,6 @@
     },
     "\/src\/scss\/_recommendation.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2909,7 +2831,6 @@
     },
     "\/src\/scss\/_reset.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2922,7 +2843,6 @@
     },
     "\/src\/scss\/_search.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2935,7 +2855,6 @@
     },
     "\/src\/scss\/_showcase.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2948,7 +2867,6 @@
     },
     "\/src\/scss\/_sidebar.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2961,7 +2879,6 @@
     },
     "\/src\/scss\/_singular.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2974,7 +2891,6 @@
     },
     "\/src\/scss\/_socialmedia.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -2987,7 +2903,6 @@
     },
     "\/src\/scss\/_splide.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3000,7 +2915,6 @@
     },
     "\/src\/scss\/_statistics.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3013,7 +2927,6 @@
     },
     "\/src\/scss\/_story.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3026,7 +2939,6 @@
     },
     "\/src\/scss\/_suggestions.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3039,7 +2951,6 @@
     },
     "\/src\/scss\/_tts.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3052,7 +2963,6 @@
     },
     "\/src\/scss\/admin\/_editor-properties.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3065,7 +2975,6 @@
     },
     "\/src\/scss\/admin\/_properties.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3078,7 +2987,6 @@
     },
     "\/src\/scss\/admin\/admin.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3091,7 +2999,6 @@
     },
     "\/src\/scss\/admin\/settings.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3104,7 +3011,6 @@
     },
     "\/src\/scss\/application-properties-splide.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 1,
       "ec" : 1,
       "ft" : 4,
@@ -3117,7 +3023,6 @@
     },
     "\/src\/scss\/application-properties.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 1,
       "ec" : 1,
       "ft" : 4,
@@ -3130,7 +3035,6 @@
     },
     "\/src\/scss\/application-splide.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 1,
       "ec" : 1,
       "ft" : 4,
@@ -3143,7 +3047,6 @@
     },
     "\/src\/scss\/application.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3156,7 +3059,6 @@
     },
     "\/src\/scss\/comments.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3169,7 +3071,6 @@
     },
     "\/src\/scss\/common\/_base.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3182,7 +3083,6 @@
     },
     "\/src\/scss\/common\/_blocks.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3195,7 +3095,6 @@
     },
     "\/src\/scss\/common\/_forms.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3208,7 +3107,6 @@
     },
     "\/src\/scss\/common\/_fullscreen.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3221,7 +3119,6 @@
     },
     "\/src\/scss\/common\/_functions.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3234,7 +3131,6 @@
     },
     "\/src\/scss\/common\/_icons.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3247,7 +3143,6 @@
     },
     "\/src\/scss\/common\/_inputs.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3260,7 +3155,6 @@
     },
     "\/src\/scss\/common\/_lightmode.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3273,7 +3167,6 @@
     },
     "\/src\/scss\/common\/_mixins.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3286,7 +3179,6 @@
     },
     "\/src\/scss\/common\/_modals.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3299,7 +3191,6 @@
     },
     "\/src\/scss\/common\/_properties.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3312,7 +3203,6 @@
     },
     "\/src\/scss\/common\/_settings.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3325,7 +3215,6 @@
     },
     "\/src\/scss\/common\/_setup.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3338,7 +3227,6 @@
     },
     "\/src\/scss\/common\/_tabs.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3351,7 +3239,6 @@
     },
     "\/src\/scss\/common\/_utility.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3364,7 +3251,6 @@
     },
     "\/src\/scss\/common\/_variables.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3377,7 +3263,6 @@
     },
     "\/src\/scss\/customize\/card-frame-battered.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3390,7 +3275,6 @@
     },
     "\/src\/scss\/customize\/card-frame-chamfered.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3403,7 +3287,6 @@
     },
     "\/src\/scss\/customize\/card-frame-stacked.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3416,7 +3299,6 @@
     },
     "\/src\/scss\/customize\/card-style-combined.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3429,7 +3311,6 @@
     },
     "\/src\/scss\/customize\/card-style-unfolded-combined.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3442,7 +3323,6 @@
     },
     "\/src\/scss\/customize\/content-list-style-free.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3455,7 +3335,6 @@
     },
     "\/src\/scss\/customize\/content-list-style-full.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3468,7 +3347,6 @@
     },
     "\/src\/scss\/customize\/content-list-style-lines.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3481,7 +3359,6 @@
     },
     "\/src\/scss\/customize\/footer-style-isolated.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3494,7 +3371,6 @@
     },
     "\/src\/scss\/customize\/header-image-style-battered.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3507,7 +3383,6 @@
     },
     "\/src\/scss\/customize\/header-image-style-chamfered.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3520,7 +3395,6 @@
     },
     "\/src\/scss\/customize\/header-image-style-grunge-frame-a-large.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3533,7 +3407,6 @@
     },
     "\/src\/scss\/customize\/header-image-style-grunge-frame-a-small.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3546,7 +3419,6 @@
     },
     "\/src\/scss\/customize\/header-style-post-content.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3559,7 +3431,6 @@
     },
     "\/src\/scss\/customize\/header-style-text-center.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 0,
       "ft" : 4,
@@ -3572,7 +3443,6 @@
     },
     "\/src\/scss\/customize\/header-style-top-split.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3585,7 +3455,6 @@
     },
     "\/src\/scss\/customize\/header-style-wide.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3598,7 +3467,6 @@
     },
     "\/src\/scss\/customize\/inset-header-image.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3611,7 +3479,6 @@
     },
     "\/src\/scss\/customize\/page-style-battered.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3624,7 +3491,6 @@
     },
     "\/src\/scss\/customize\/page-style-chamfered.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3637,7 +3503,6 @@
     },
     "\/src\/scss\/customize\/page-style-grunge-a.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3650,7 +3515,6 @@
     },
     "\/src\/scss\/customize\/page-style-interface-a.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3663,7 +3527,6 @@
     },
     "\/src\/scss\/customize\/page-style-layered-peaks-a.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3676,7 +3539,6 @@
     },
     "\/src\/scss\/customize\/page-style-layered-steps-a.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3689,7 +3551,6 @@
     },
     "\/src\/scss\/customize\/page-style-ringbook.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3702,7 +3563,6 @@
     },
     "\/src\/scss\/customize\/page-style-wave-a.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3715,7 +3575,6 @@
     },
     "\/src\/scss\/customize\/polygon-battered.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3728,7 +3587,6 @@
     },
     "\/src\/scss\/editor.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3741,7 +3599,6 @@
     },
     "\/src\/scss\/epub.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 0,
       "ft" : 4,
@@ -3754,7 +3611,6 @@
     },
     "\/src\/scss\/fonts-base.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3767,7 +3623,6 @@
     },
     "\/src\/scss\/fonts-full.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3780,7 +3635,6 @@
     },
     "\/src\/scss\/fonts-head.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3793,7 +3647,6 @@
     },
     "\/src\/scss\/fonts\/cormorant-garamond.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3806,7 +3659,6 @@
     },
     "\/src\/scss\/fonts\/crimson-text.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3819,7 +3671,6 @@
     },
     "\/src\/scss\/fonts\/open-dyslexic-3.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3832,7 +3683,6 @@
     },
     "\/src\/scss\/fonts\/roboto-mono.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3845,7 +3695,6 @@
     },
     "\/src\/scss\/fonts\/roboto-serif.scss" : {
       "aP" : 0,
-      "bl" : 0,
       "co" : 0,
       "ec" : 1,
       "ft" : 4,
@@ -3874,7 +3723,6 @@
     },
     "\/style.css" : {
       "aP" : 1,
-      "bl" : 0,
       "ci" : 0,
       "co" : 0,
       "ft" : 16,
@@ -4240,10 +4088,6 @@
     },
     "babelRetainLines" : 0,
     "babelUseBuiltInsType" : 0,
-    "bowerAbbreviatedPath" : "bower_components",
-    "bowerForceLatestOnConflict" : 1,
-    "bowerTargetDependencyListType" : 1,
-    "bowerUseExactVersion" : 0,
     "browserRefreshDelay" : 0,
     "browserslistString" : ">0.2%, last 2 versions, Firefox ESR, not dead",
     "buildEnvironment" : 0,
@@ -4977,7 +4821,6 @@
       "cssoStyle" : 0,
       "purgeCSSStyle" : 0,
       "shouldRunAutoprefixer" : 1,
-      "shouldRunBless" : 0,
       "sourceMapStyle" : 0
     },
     "languageDefaultsGIF" : {
@@ -5066,7 +4909,6 @@
       "purgeCSSStyle" : 0,
       "rewriteURLStyle" : 0,
       "shouldRunAutoprefixer" : 0,
-      "shouldRunBless" : 0,
       "sourceMapStyle" : 0,
       "strictImports" : 0,
       "strictUnits" : 0
@@ -5138,7 +4980,6 @@
       "outputStyle" : 3,
       "purgeCSSStyle" : 0,
       "shouldRunAutoprefixer" : 0,
-      "shouldRunBless" : 0,
       "sourceMapStyle" : 0
     },
     "languageDefaultsSLIM" : {
@@ -5170,7 +5011,6 @@
       "purgeCSSStyle" : 0,
       "resolveRelativeURLS" : 0,
       "shouldRunAutoprefixer" : 0,
-      "shouldRunBless" : 0,
       "sourceMapStyle" : 0
     },
     "languageDefaultsSVG" : {
@@ -5180,7 +5020,9 @@
       "autoOutputPathReplace1" : "",
       "autoOutputPathReplace2" : "",
       "autoOutputPathStyle" : 0,
-      "pluginMask" : 52780316221407
+      "pluginMask" : 52780316221407,
+      "prettyPrinted" : 0,
+      "useMultipass" : 0
     },
     "languageDefaultsTS" : {
       "autoOutputAction" : 0,
@@ -5189,12 +5031,13 @@
       "autoOutputPathReplace1" : "",
       "autoOutputPathReplace2" : "",
       "autoOutputPathStyle" : 0,
+      "bundleFormat" : 4,
       "createDeclarationFile" : 0,
       "jsxMode" : 0,
       "minifierStyle" : 0,
       "moduleDetectionType" : 0,
-      "moduleResolutionType" : 0,
-      "moduleType" : 2,
+      "moduleResolutionType" : 5,
+      "moduleType" : 5,
       "removeComments" : 0,
       "sourceMapStyle" : 0,
       "targetECMAVersion" : 2018
@@ -5202,6 +5045,16 @@
     "languageDefaultsUserDefined" : [
 
     ],
+    "languageDefaultsWEBP" : {
+      "autoOutputAction" : 0,
+      "autoOutputPathFilenamePattern" : "*.webp",
+      "autoOutputPathRelativePath" : "",
+      "autoOutputPathReplace1" : "",
+      "autoOutputPathReplace2" : "",
+      "autoOutputPathStyle" : 0,
+      "optimizationPresetUUID" : "lpckwebp-default",
+      "rgbQuality" : 75
+    },
     "npmAbbreviatedPath" : "",
     "npmCreatePackageLock" : 1,
     "npmInstallOptionalDependencies" : 0,
@@ -5256,15 +5109,12 @@
     "susyVersion" : 3,
     "tsAllowArbitraryExtensions" : 0,
     "tsAllowImportingTSExtensions" : 0,
-    "tsAllowSyntheticDefaultImports" : 0,
     "tsAllowUMDGlobalAccess" : 0,
     "tsAllowUnreachableCode" : 0,
     "tsAllowUnusedLabels" : 0,
-    "tsAlwaysStrict" : 0,
-    "tsDownlevelIteration" : 0,
+    "tsConfigFileHandlingType" : 0,
     "tsEmitBOM" : 0,
     "tsEmitDecoratorMetadata" : 0,
-    "tsESModuleInterop" : 0,
     "tsExactOptionalPropertyTypes" : 0,
     "tsExperimentalDecorators" : 0,
     "tsForceConsistentCasingInFileNames" : 1,
@@ -5272,6 +5122,7 @@
     "tsIsolatedModules" : 0,
     "tsJSXFactory" : "React.createElement",
     "tsJSXFragmentFactory" : "Fragment",
+    "tsLibString" : "",
     "tsNoEmitHelpers" : 0,
     "tsNoFallthroughCasesInSwitch" : 0,
     "tsNoImplicitAny" : 0,
@@ -5282,6 +5133,7 @@
     "tsNoPropertyAccessFromIndexSignature" : 0,
     "tsNoResolve" : 0,
     "tsNoUncheckedIndexAccess" : 0,
+    "tsNoUncheckedSideEffectImports" : 0,
     "tsNoUnusedLocals" : 0,
     "tsNoUnusedParameters" : 0,
     "tsPreserveConstEnums" : 0,
@@ -5294,6 +5146,7 @@
     "tsStrictNullChecks" : 0,
     "tsStrictPropertyInitialization" : 0,
     "tsStripInternal" : 0,
+    "tsTypesString" : "*",
     "tsUseDefineForClassFields" : 0,
     "tsUseUnknownInCatchVariables" : 0,
     "tsVerbatimModuleSyntax" : 0,
